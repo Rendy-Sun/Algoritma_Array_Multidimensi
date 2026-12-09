@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Algoritma_array_multidimensi/Algoritma_array_multidimensi.vcxproj" />
+</Solution>
